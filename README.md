@@ -1,16 +1,9 @@
 <p align="right"><sub><b>Português</b> · <a href="./README.en.md">English</a></sub></p>
 
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
-  <img width="100%" alt="Matheus Lemes — uma imagem passa por camadas convolucionais e por uma rede neural até a classe prevista" src="./assets/hero-dark.svg" />
-</picture>
-</p>
+<h1 align="center">Matheus Lemes</h1>
 
 <p align="center">
-  <b>Software que percebe o mundo físico — do sensor à rede neural.</b><br />
-  <sub>Engenharia de Software @ UnB · Brasília</sub>
+  <sub>Estudante de Engenharia de Software na UnB · Brasília</sub>
 </p>
 
 <p align="center">

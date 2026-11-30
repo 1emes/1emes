@@ -1,16 +1,9 @@
 <p align="right"><sub><a href="./README.md">Português</a> · <b>English</b></sub></p>
 
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
-  <img width="100%" alt="Matheus Lemes — an image flows through convolutional layers and a neural network to the predicted class" src="./assets/hero-dark.svg" />
-</picture>
-</p>
+<h1 align="center">Matheus Lemes</h1>
 
 <p align="center">
-  <b>Software that senses the physical world — from sensor to neural network.</b><br />
-  <sub>Software Engineering @ UnB · Brasília, Brazil</sub>
+  <sub>Software Engineering student at UnB · Brasília, Brazil</sub>
 </p>
 
 <p align="center">
