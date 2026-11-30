@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <a href="https://matheus-lemes.matheuslemesam.chatgpt.site"><img src="https://img.shields.io/badge/Portfolio-57D9E8?style=for-the-badge&labelColor=0B1220&logo=googlechrome&logoColor=0B1220" alt="Portfolio" /></a>
+  <a href="https://matheus-lemes.matheuslemesam.chatgpt.site"><img src="https://img.shields.io/badge/Portfolio-57D9E8?style=for-the-badge" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/matheus-lemes-amaral-877a71309/"><img src="https://img.shields.io/badge/LinkedIn-B6A0FF?style=for-the-badge&logo=linkedin&logoColor=0B1220" alt="LinkedIn" /></a>
   <a href="mailto:matheuslemesam@gmail.com"><img src="https://img.shields.io/badge/Email-F3B66A?style=for-the-badge&logo=gmail&logoColor=0B1220" alt="Email" /></a>
 </p>
