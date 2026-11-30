@@ -3,7 +3,7 @@
 <h1 align="center">Matheus Lemes</h1>
 
 <p align="center">
-  <sub>Software Engineering student at UnB · Brasília, Brazil</sub>
+  <sub>I study Software Engineering at UnB · Brasília, Brazil</sub>
 </p>
 
 <p align="center">
@@ -14,7 +14,7 @@
 
 ## About
 
-Focused on **artificial intelligence**, **computer vision** and **embedded systems**. Former member of **Gama CubeDesign**, where I worked on the remote sensing of the **GamaSat-01** mission — detecting oil slicks at sea and identifying the responsible vessel from satellite images.
+I focus on **artificial intelligence**, **computer vision** and **embedded systems**. I was a member of **Gama CubeDesign**, where I worked on the remote sensing of the **GamaSat-01** mission: detecting oil slicks at sea and identifying the responsible vessel from satellite images.
 
 ## Projects
 
@@ -28,7 +28,8 @@ Focused on **artificial intelligence**, **computer vision** and **embedded syste
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,cpp,c,rust,ts&theme=dark" height="44" alt="Python, C++, C, Rust, TypeScript" /><br /><br />
   <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,arduino,react,nodejs&theme=dark" height="44" alt="PyTorch, TensorFlow, OpenCV, Arduino, React, Node.js" /><br /><br />
-  <img src="https://skillicons.dev/icons?i=docker,git,github,bash,linux&theme=dark" height="44" alt="Docker, Git, GitHub, Bash, Linux" />
+  <img src="https://skillicons.dev/icons?i=docker,git,github,bash,linux&theme=dark" height="44" alt="Docker, Git, GitHub, Bash, Linux" /><br /><br />
+  <img src="./assets/ferramentas-ia.svg" height="44" alt="Claude Code, Codex, Gemini, Ollama, Colab" />
 </p>
 
 <p align="center">

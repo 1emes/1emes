@@ -3,7 +3,7 @@
 <h1 align="center">Matheus Lemes</h1>
 
 <p align="center">
-  <sub>Estudante de Engenharia de Software na UnB · Brasília</sub>
+  <sub>Estudo Engenharia de Software na UnB · Brasília</sub>
 </p>
 
 <p align="center">
@@ -14,7 +14,7 @@
 
 ## Sobre
 
-Foco em **inteligência artificial**, **visão computacional** e **sistemas embarcados**. Ex-integrante da **Gama CubeDesign**, onde trabalhou no sensoriamento remoto da missão **GamaSat-01** — detecção de manchas de óleo no mar e identificação do navio responsável a partir de imagens de satélite.
+Meu foco é **inteligência artificial**, **visão computacional** e **sistemas embarcados**. Fui integrante da **Gama CubeDesign**, onde trabalhei no sensoriamento remoto da missão **GamaSat-01**: detectar manchas de óleo no mar e identificar o navio responsável a partir de imagens de satélite.
 
 ## Projetos
 
@@ -28,7 +28,8 @@ Foco em **inteligência artificial**, **visão computacional** e **sistemas emba
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,cpp,c,rust,ts&theme=dark" height="44" alt="Python, C++, C, Rust, TypeScript" /><br /><br />
   <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,arduino,react,nodejs&theme=dark" height="44" alt="PyTorch, TensorFlow, OpenCV, Arduino, React, Node.js" /><br /><br />
-  <img src="https://skillicons.dev/icons?i=docker,git,github,bash,linux&theme=dark" height="44" alt="Docker, Git, GitHub, Bash, Linux" />
+  <img src="https://skillicons.dev/icons?i=docker,git,github,bash,linux&theme=dark" height="44" alt="Docker, Git, GitHub, Bash, Linux" /><br /><br />
+  <img src="./assets/ferramentas-ia.svg" height="44" alt="Claude Code, Codex, Gemini, Ollama, Colab" />
 </p>
 
 <p align="center">
